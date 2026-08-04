@@ -142,7 +142,7 @@ export function ArchitectureDiagram() {
       <Node x={255} y={176} w={150} h={84} tag="EDGE" title="API Gateway" sub="Routing · Rate-limit" color={CYAN} />
       <Node x={470} y={168} w={170} h={100} tag="CORE" title="Spring Boot" sub="REST Services" color={VIOLET} />
       <Node x={470} y={44} w={170} h={84} tag="SECURITY" title="Auth Layer" sub="JWT · OAuth 2.0" color={MAGENTA} />
-      <Node x={735} y={170} w={170} h={96} tag="PERSISTENCE" title="Data Layer" sub="SQL · Mongo · DynamoDB" color={CYAN} />
+      <Node x={735} y={170} w={170} h={96} tag="PERSISTENCE" title="Data Layer" sub="PostgreSQL · MySQL · Redis" color={CYAN} />
 
       {/* legend */}
       <g fontFamily="var(--font-mono)" fontSize={10}>

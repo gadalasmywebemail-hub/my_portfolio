@@ -43,7 +43,7 @@ export function Contact() {
         >
           <HoloCard glow="rgba(45,226,230,0.2)" className="p-8 sm:p-10">
             <motion.a
-              href="mailto:gadalas.mywebemail@gmail.com"
+              href="mailto:sgadala59@gmail.com"
               className="group inline-flex flex-wrap items-center justify-center gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-6 py-4 font-mono text-base text-white transition-colors hover:border-neon-cyan/60"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
@@ -51,18 +51,18 @@ export function Contact() {
               <svg className="h-5 w-5 text-neon-cyan" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
-              gadalas.mywebemail@gmail.com
+              sgadala59@gmail.com
               <span className="animate-blink text-neon-cyan">▋</span>
             </motion.a>
 
             <a
-              href="tel:+15136063470"
+              href="tel:+15134425502"
               className="mt-4 inline-flex items-center justify-center gap-2 font-mono text-sm text-white/55 transition-colors hover:text-neon-cyan"
             >
               <svg className="h-4 w-4 text-neon-cyan/70" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
-              +1 513 606 3470
+              +1 513 442 5502
             </a>
 
             {/* Divider */}

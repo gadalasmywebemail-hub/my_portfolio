@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
 const TICKER = [
-  "JAVA 21", "SPRING BOOT", "REACT", "ANGULAR", "AWS", "KAFKA",
-  "DOCKER", "KUBERNETES", "REST APIs", "RAG", "PostgreSQL", "MICROSERVICES",
+  "JAVA", "PYTHON", "GO", "SPRING BOOT", "REACT", "NEXT.JS", "GRAPHQL",
+  "KAFKA", "DOCKER", "KUBERNETES", "POSTGRESQL", "AWS", "AZURE", "GCP",
 ];
 
 function Readout() {
@@ -166,7 +166,7 @@ export function Hero() {
             transition={{ delay: 1.2, duration: 0.6 }}
           />
           <span className="hud-label text-sm text-neon-cyan glow-cyan sm:text-base">
-            FULL STACK ENGINEER
+            SOFTWARE ENGINEER · FULL STACK
           </span>
           <motion.span
             className="h-px bg-neon-cyan/60"

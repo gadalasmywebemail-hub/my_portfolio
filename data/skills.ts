@@ -7,26 +7,26 @@ export interface SkillCategory {
 export const skillCategories: SkillCategory[] = [
   {
     category: "Backend",
-    skills: ["Java 17 / 21", "Spring Boot", "Spring Cloud", "Spring WebFlux", "Spring Security", "Resilience4j", "Hibernate / JPA"],
+    skills: ["Java", "Python", "Go", "C#", "C++", "Spring Boot", "ASP.NET Core", "Node.js", "Express", "gRPC"],
   },
   {
     category: "Frontend",
-    skills: ["React.js", "Angular", "TypeScript", "JavaScript", "HTML5", "CSS3"],
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Zustand", "Redux"],
   },
   {
     category: "APIs & Messaging",
-    skills: ["REST", "OpenAPI / Swagger", "gRPC", "Kafka", "Azure Service Bus", "AWS API Gateway"],
+    skills: ["REST", "GraphQL", "OpenAPI / Swagger", "Postman", "Amazon API Gateway", "Azure API Management", "Kafka", "RabbitMQ"],
   },
   {
     category: "Cloud & DevOps",
-    skills: ["AWS EKS / ECS", "Fargate", "Lambda", "Docker", "Kubernetes", "Terraform", "Azure", "GitHub Actions", "Jenkins"],
+    skills: ["Docker", "Kubernetes", "Amazon ECS", "GKE", "Helm", "AWS Lambda", "Azure Functions", "Terraform", "GitHub Actions", "GitLab CI", "Jenkins"],
   },
   {
     category: "Data & AI",
-    skills: ["PostgreSQL", "MongoDB", "Redis", "Amazon RDS", "LangChain4j", "Pinecone", "Claude API", "OpenAI API", "RAG Pipelines"],
+    skills: ["PostgreSQL", "MySQL", "SQL Server", "Redis", "Amazon S3", "OpenAI API", "LangChain", "Pinecone", "Vertex AI", "Hugging Face"],
   },
   {
-    category: "Quality & Security",
-    skills: ["JUnit 5", "Mockito", "Testcontainers", "OAuth2", "JWT", "SonarQube", "Prometheus", "Grafana", "Jaeger"],
+    category: "Security & Monitoring",
+    skills: ["OAuth2", "JWT", "AWS WAF", "Azure Key Vault", "Prometheus", "Grafana", "Jaeger", "Sentry", "AWS CloudWatch", "Azure Monitor"],
   },
 ];

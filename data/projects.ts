@@ -9,30 +9,30 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "AI Knowledge Search & Benefits Q&A",
+    title: "High-Traffic Collaboration APIs",
     description:
-      "Built retrieval and account-management APIs at TeamsVise with LangChain4j, AWS API Gateway, and a Pinecone vector database for enterprise knowledge search across 3M+ indexed records, plus an AI-powered benefits Q&A assistant on the Anthropic Claude and OpenAI APIs.",
-    tags: ["LangChain4j", "Pinecone", "Claude API", "OpenAI", "RAG"],
+      "Stabilized and scaled the collaboration platform at TeamsVise — idempotent REST endpoints, GraphQL resolvers with batching and field-level aggregation, and Amazon CloudFront caching with AWS WAF backpressure that keeps requests steady for thousands of active users while cutting worst-case p95 latency from 1.8s to 740ms.",
+    tags: ["GraphQL", "TypeScript", "Amazon ECS", "CloudFront", "AWS"],
     featured: true,
   },
   {
-    title: "Collaboration Platform Microservices",
+    title: "Event-Driven Collaboration Microservices",
     description:
-      "Helped break a legacy collaboration monolith into 6 independently deployable services with Java 21, Spring Boot, and Spring Cloud, and built the React workspace UI — real-time notification panels and collaborative editing over resilient WebSocket subscriptions.",
-    tags: ["Java 21", "Spring Boot", "Spring Cloud", "React", "WebSocket"],
+      "Built backend collaboration microservices in .NET Core and C#, aligning service boundaries with existing Node.js services for gradual migration — event-driven updates over Amazon SQS and DynamoDB streams, responsive React interfaces on Context API and Zustand, and Cypress/Jest suites wired into GitHub Actions CI/CD.",
+    tags: [".NET Core", "C#", "Amazon SQS", "DynamoDB", "React"],
     featured: true,
   },
   {
     title: "Payment Services Platform",
     description:
-      "Consolidated scattered payment components at Bread Financial into a shared Spring Boot service layer in Java 17, with Kafka and Azure Service Bus event pipelines, idempotent authorization callbacks, and Redis caching that cut p95 latency from 320ms to under 80ms.",
-    tags: ["Java 17", "Spring Boot", "Kafka", "Azure Service Bus", "Redis"],
+      "Hardened Java payment workflows at Bread Financial under tight regulatory and audit constraints — Spring Boot microservices with Kafka pipelines, OAuth JWT authorization enforced through Azure API Management and Key Vault, PostgreSQL query-plan tuning that trimmed read latency by 180ms, and dead-letter-safe retries that kept settlement running through transient outages.",
+    tags: ["Java", "Spring Boot", "Kafka", "Azure", "PostgreSQL"],
     featured: true,
   },
   {
-    title: "Event-Driven Resilience Toolkit",
+    title: "Claims Portal & Go Services",
     description:
-      "Hardened event processing across EKS services with idempotency keys, retry-with-jitter, and dead-letter queues — taking corrupted events from ~1,200/week to near zero — backed by Resilience4j circuit breakers and Jaeger tracing that cut MTTR from ~90 to ~25 minutes.",
-    tags: ["Kafka", "Resilience4j", "AWS EKS", "Jaeger", "Idempotency"],
+      "Wrote Go service components with parameterized MySQL queries for core business workflows at Zensar, containerized modules with Docker and rolled them into Google Kubernetes Engine, and implemented a modern claims portal in HTML5, CSS3, and Vue.js — migrating key widgets to Angular for shared-library consistency.",
+    tags: ["Go", "MySQL", "GKE", "Docker", "Vue.js"],
   },
 ];

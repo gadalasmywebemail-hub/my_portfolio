@@ -8,7 +8,7 @@ import { ArchitectureDiagram } from "@/components/viz/ArchitectureDiagram";
 const captions = [
   { k: "01", t: "Secure by default", d: "JWT & OAuth 2.0 on every route" },
   { k: "02", t: "Resilient services", d: "Spring Boot & Kafka event-driven core" },
-  { k: "03", t: "Cloud-native", d: "Deployed across AWS EKS / ECS / Fargate" },
+  { k: "03", t: "Cloud-native", d: "Deployed across AWS · Azure · GCP" },
 ];
 
 export function Architecture() {

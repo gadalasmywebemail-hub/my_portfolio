@@ -14,20 +14,20 @@ export const experiences: Experience[] = [
     period: "Jul 2024 — Present",
     location: "Remote, USA",
     current: true,
-    highlight: "Microservices · RAG & LLM APIs · React · AWS EKS / ECS",
+    highlight: "GraphQL & REST APIs · Amazon ECS · React · .NET Core · LLM Workflows",
   },
   {
     company: "Bread Financial",
     role: "Software Engineer",
     period: "Jun 2023 — May 2024",
     location: "Remote, USA",
-    highlight: "Payment Microservices · Kafka · Azure · Redis",
+    highlight: "Java Payment Services · Spring Boot · Kafka · PostgreSQL · Azure",
   },
   {
     company: "Zensar Technologies",
     role: "Application Developer Engineer",
     period: "May 2020 — Jul 2022",
     location: "Maharashtra, India",
-    highlight: "Spring Boot REST APIs · Kafka · Angular · CI/CD",
+    highlight: "Go & Node.js Services · MySQL · Docker · GKE · CI/CD",
   },
 ];

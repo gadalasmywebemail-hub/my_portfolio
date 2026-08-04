@@ -23,15 +23,15 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Srikanth Gadala — Full Stack Engineer // NEXUS",
+  title: "Srikanth Gadala — Software Engineer // NEXUS",
   description:
-    "A next-gen interactive universe. Full Stack Application Engineer with 3+ years building enterprise and fintech systems with Java, Spring Boot, React, and AWS.",
-  keywords: ["portfolio", "full stack", "java", "spring boot", "react", "aws", "software engineer", "3d", "webgl"],
+    "A next-gen interactive universe. Full-stack software engineer with 5 years building production SaaS and financial systems with Java, Python, Go, TypeScript, and multi-cloud AWS · Azure · GCP.",
+  keywords: ["portfolio", "full stack", "java", "python", "go", "typescript", "react", "graphql", "aws", "azure", "gcp", "software engineer", "3d", "webgl"],
   authors: [{ name: "Srikanth Gadala" }],
   openGraph: {
-    title: "Srikanth Gadala — Full Stack Engineer",
+    title: "Srikanth Gadala — Software Engineer",
     description:
-      "An immersive sci-fi portfolio. Java · Spring Boot · React · AWS.",
+      "An immersive sci-fi portfolio. Java · Python · Go · TypeScript · AWS · Azure · GCP.",
     type: "website",
   },
 };

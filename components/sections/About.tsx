@@ -6,16 +6,16 @@ import { Counter } from "@/components/ui/Counter";
 import { RadialGauge } from "@/components/viz/RadialGauge";
 
 const stats = [
-  { value: 5, suffix: "+", label: "YEARS EXPERIENCE", color: "#2de2e6" },
-  { value: 30, suffix: "+", label: "TECHNOLOGIES", color: "#4d7cff" },
+  { value: 5, suffix: "", label: "YEARS EXPERIENCE", color: "#2de2e6" },
+  { value: 40, suffix: "+", label: "TECHNOLOGIES", color: "#4d7cff" },
   { value: 10, suffix: "+", label: "PROJECTS SHIPPED", color: "#9d5cff" },
   { value: 2, suffix: "", label: "DEGREES", color: "#ff3df0" },
 ];
 
 const gauges = [
   { label: "Java / Spring", value: 95, color: "#2de2e6" },
-  { label: "Backend / APIs", value: 92, color: "#4d7cff" },
-  { label: "React / Angular", value: 85, color: "#9d5cff" },
+  { label: "Python / Go", value: 88, color: "#4d7cff" },
+  { label: "React / TypeScript", value: 85, color: "#9d5cff" },
   { label: "Cloud / DevOps", value: 82, color: "#ff3df0" },
 ];
 
